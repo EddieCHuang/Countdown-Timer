@@ -14,15 +14,43 @@
     <a href="" target > Linklin </a>
 
 
-    <img src="" alt="random image">
+    <img src="random.jpg" alt="random image" width="100" height="100">
 
-    <audio autoplay loop>
-        <source src="">
+    <audio control autoplay loop>
+        <source src="randomaudio.mp3" type="audio/mpeg">
+        Your browser does not support the audio tag
     </audio>
 
-    <video loop autoplay>
-        <source src="">
+    <video loop autoplay muted width="200" height="200">
+        <source src="randomvideo.mp4" type="video/mp4">
+        Your browser does not support the video tag
     </video>
+
+    <label for="subtitle">Subtitle</label>
+    <input 
+    type="text"
+    id="subtitle"
+    name="subtitle"
+    size="100"
+    />
+
+
+    <select name="Time" id="Time">
+        <option value="1">1 second</option>
+        <option value="7">7 second</option>
+        <option value="14">14 second</option>
+        <option value="30">30 second</option>
+        <option value="70">1 min 10 second</option>
+        <option value="600">10 min</option>
+        <option value="720">12 min</option>
+        <option value="1100">18 min 20 second</option>
+    </select>
+
+
+    <div id="countdown-display"> 
+
+    </div>
+
 
     <table>
         <tr>
@@ -32,7 +60,7 @@
     </table>
 
     <button>
-        This is a button
+        To insert into the table
     </button>
     
 </body>
